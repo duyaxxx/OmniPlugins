@@ -64,6 +64,38 @@
           "Description": "在副本内外为好友和手动名单中的玩家固定头顶名字、称号和血条的颜色。可分别调整文字和描边。"
         }
       }
+    },
+    {
+      "InternalName": "HidePluginChat",
+      "Author": "COXOIDA",
+      "RepositoryURL": "https://github.com/duyaxxx/OmniPlugins",
+      "Version": "1.0.0",
+      "ApiVersion": 1,
+      "MinimumOmniVersion": "1.2.1.9",
+      "File": "Modules/HidePluginChat/1.0.0/HidePluginChat.dll",
+      "Sha256": "4BFACB2BA08BD293D23CA09384328C4D80E9812B90B7E13B4297A852C324446A",
+      "Localization": {
+        "Source": {
+          "Title": "隐藏插件聊天消息",
+          "Description": "隐藏卫月和插件通过标准聊天接口输出的新消息。保留游戏系统消息和玩家聊天。"
+        }
+      }
+    },
+    {
+      "InternalName": "HideMacroGear",
+      "Author": "COXOIDA",
+      "RepositoryURL": "https://github.com/duyaxxx/OmniPlugins",
+      "Version": "1.0.1",
+      "ApiVersion": 1,
+      "MinimumOmniVersion": "1.2.1.9",
+      "File": "Modules/HideMacroGear/1.0.1/HideMacroGear.dll",
+      "Sha256": "3FD6D79567FEDC9D3455581B4841F7E5021F06DD9DAAC17C8B939D50CE663A65",
+      "Localization": {
+        "Source": {
+          "Title": "隐藏用户宏图标的小齿轮",
+          "Description": "隐藏用户宏图标右上角的齿轮标记，保留宏的执行和热键栏点击反馈。停用后恢复标记。"
+        }
+      }
     }
   ]
 }
