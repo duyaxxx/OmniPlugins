@@ -32,6 +32,38 @@
           "Description": "在各地图将镜头转向焦点或带圆圈标记的目标，随后持续回中。手动操作镜头即可停止。"
         }
       }
+    },
+    {
+      "InternalName": "ChocoboDye",
+      "Author": "COXOIDA",
+      "RepositoryURL": "https://github.com/duyaxxx/OmniPlugins",
+      "Version": "1.5.1",
+      "ApiVersion": 1,
+      "MinimumOmniVersion": "1.2.1.9",
+      "File": "Modules/ChocoboDye/1.5.1/ChocoboDye.dll",
+      "Sha256": "800C34BA5B8494CE6E76E2D98D2757B1FCABA4D0F879C80D994CBD7E0AEF928E",
+      "Localization": {
+        "Source": {
+          "Title": "陆行鸟染色",
+          "Description": "计算陆行鸟染色配方，从聊天历史恢复进度，在专属陆行鸟菜单按清单自动喂食。"
+        }
+      }
+    },
+    {
+      "InternalName": "YiZhiChengMing",
+      "Author": "COXOIDA",
+      "RepositoryURL": "https://github.com/duyaxxx/OmniPlugins",
+      "Version": "1.0.0",
+      "ApiVersion": 1,
+      "MinimumOmniVersion": "1.2.1.9",
+      "File": "Modules/YiZhiChengMing/1.0.0/YiZhiChengMing.dll",
+      "Sha256": "B137002BB3FAD931068B96905AB7380825825F7CA7CE5E19C800BBA9099CD9A0",
+      "Localization": {
+        "Source": {
+          "Title": "一直橙名",
+          "Description": "在副本内外为好友和手动名单中的玩家固定头顶名字、称号和血条的颜色。可分别调整文字和描边。"
+        }
+      }
     }
   ]
 }
