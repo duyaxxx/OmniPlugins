@@ -96,6 +96,22 @@
           "Description": "隐藏用户宏图标右上角的齿轮标记，保留宏的执行和热键栏点击反馈。停用后恢复标记。"
         }
       }
+    },
+    {
+      "InternalName": "MoreCommand",
+      "Author": "COXOIDA",
+      "RepositoryURL": "https://github.com/duyaxxx/OmniPlugins",
+      "Version": "0.4.43",
+      "ApiVersion": 1,
+      "MinimumOmniVersion": "1.1.8.2",
+      "File": "Modules/MoreCommand/0.4.43/MoreCommand.dll",
+      "Sha256": "4D42172F3B7AC3E981C92FB9C0E0DA6206534FBA0271E6DD93EDA76FF88633BF",
+      "Localization": {
+        "Source": {
+          "Title": "更多的文本指令",
+          "Description": "独立宏库，每页 100 个槽位，可增加页面，并支持普通热键栏、快捷面板与多根模拟热键栏。"
+        }
+      }
     }
   ]
 }
